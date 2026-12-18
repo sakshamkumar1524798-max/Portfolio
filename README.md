@@ -1,15 +1,46 @@
-# Saksham Kumar Maurya — Portfolio & Career Monograph
+# Saksham Kumar Maurya — Personal Portfolio
 
-Static editorial portfolio designed and built for deployment on GitHub Pages (`https://sakshamkumar1524798-max.github.io/project/`).
+**Live Website:** https://sakshamkumar1524798-max.github.io/Portfolio/
 
-## Structure
+A personal portfolio showcasing my professional experience, entrepreneurial projects, digital builds, skills, achievements, education and career journey.
 
-- `index.html` — Semantic editorial portfolio covering verified work, Enactus 5-project breakdown, live & concept digital builds, interactive Skills-to-Proof explorer, academics, case competitions, and Executive Resume Vault.
-- `styles.css` — Warm Alabaster + Savile Midnight Navy + Burnished Champagne Gold design tokens with full responsive breakpoints and `prefers-reduced-motion` support.
-- `script.js` — Accessible filter tabs, 5-project tablist, connected Skills-to-Proof map, copy-to-clipboard / `mailto:` composer, and progressive GSAP + ScrollTrigger entrance choreography.
-- `assets/` — Portrait (`saksham-portrait.jpg`) and monogram favicon (`favicon.svg`).
-- `resumes/` — Four verified one-page PDFs (`Designed`, `ATS`, `Strategy & BD`, `Growth & Marketing`).
+## Website Features
 
-## Deploying to GitHub Pages
+- Professional introduction and portfolio
+- Work experience and entrepreneurial projects
+- Five Enactus projects
+- Digital products and website builds
+- Interactive Skills-to-Proof explorer
+- Academic qualifications and achievements
+- Case competitions and credentials
+- Four downloadable professional resumes
+- Responsive desktop and mobile design
 
-Copy all files from this directory directly into the root of `github.com/sakshamkumar1524798-max/project` (`main` branch). No build step is required.
+## Technology Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- GSAP
+- ScrollTrigger
+- GitHub Pages
+
+## Repository Structure
+
+- `index.html` — Website structure
+- `styles.css` — Styling and responsive layouts
+- `script.js` — Interactive functionality
+- `assets/` — Images and favicon
+- `resumes/` — Professional resume PDFs
+
+## Deployment
+
+Hosted using GitHub Pages.
+
+Repository: https://github.com/sakshamkumar1524798-max/Portfolio
+
+Live URL: https://sakshamkumar1524798-max.github.io/Portfolio/
+
+---
+
+© 2026 Saksham Kumar Maurya. All rights reserved.
